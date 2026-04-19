@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hokipro176.asia/sitemap.xml
